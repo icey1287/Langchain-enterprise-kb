@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+langchain>=0.0
+requests
+python-dotenv
+faiss-cpu
+tqdm
+pydantic
